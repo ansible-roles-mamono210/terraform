@@ -20,7 +20,7 @@ Dependencies
 
 [EPEL](https://docs.fedoraproject.org/en-US/epel/) and [jq](https://github.com/stedolan/jq) installed before running this role.
 
-[ansible-roles-matsumura/jq](https://github.com/ansible-roles-matsumura/jq)
+[ansible-roles-mamono210/jq](https://github.com/ansible-roles-mamono210/jq)
 
 Example Playbook
 ----------------

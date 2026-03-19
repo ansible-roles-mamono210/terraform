@@ -6,9 +6,9 @@ galaxy_info:
   description: Terraform installation for Linux.
   galaxy_tags: []
   license: "license (BSD, MIT)"
-  min_ansible_version: 4.5
-  role_name: terraform
+  min_ansible_version: 13.4.0
   platforms:
     - name: EL
       versions:
         - 9
+  role_name: terraform
